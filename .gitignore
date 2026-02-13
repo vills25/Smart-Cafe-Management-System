@@ -1,0 +1,22 @@
+# ENV
+.env
+
+# NODE
+node_modules/
+dist/
+.vite/
+
+# PYTHON
+venv/
+__pycache__/
+*.pyc
+
+# DATABASE
+*.db
+*.sqlite3
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
